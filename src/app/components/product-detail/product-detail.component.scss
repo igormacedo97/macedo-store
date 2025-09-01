@@ -1,0 +1,28 @@
+.card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #FF0000;
+  background-color: #FAF6F2;
+}
+
+@media (max-width: 767px) {
+  .card-title {
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 1rem;
+    color: #0000FF;
+  }
+}
+
+.btn-primary {
+  background-color: #BFA181;
+  border-color: #BFA181;
+}
+
+.card-body{
+  background-color: #FAF6F2;
+}
+
+.card-header, .card-footer, .card-body{
+  background-color: #FAF6F2;
+}
